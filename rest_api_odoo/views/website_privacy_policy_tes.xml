@@ -1,0 +1,154 @@
+<odoo>
+  <template id="privacy_policy_tes_template" name="Privacy Policy - TES">
+    <t t-call="website.layout">
+      <section class="container my-5 tes-privacy-policy">
+        <div class="row">
+          <div class="col-lg-10 offset-lg-1">
+
+            <h1 class="text-center mb-5 fw-bold">Privacy Policy — The English School (TES)</h1>
+
+            <p><strong>Effective date:</strong> October 12, 2025</p>
+            <p><strong>App covered:</strong> The English School (TES) mobile application (“App”)</p>
+            <p><strong>Who we are:</strong> The English School, Kuwait, PO Box 379 - Safat, 13004 Kuwait</p>
+            <p><strong>Contact:</strong> <a href="mailto:accounts@tes.edu.kw">accounts@tes.edu.kw</a> | Landline: +965 22271385</p>
+
+            <hr class="my-4"/>
+
+            <h2 class="mt-4">Quick Summary (TL;DR)</h2>
+            <ul class="mb-4">
+              <li>We collect parent/guardian account details, student identifiers needed for billing, and payment transaction details.</li>
+              <li>Card &amp; bank data are processed by our payment provider(s); we do not store full card numbers.</li>
+              <li>We use this data to show invoices, process payments, send receipts and reminders, prevent fraud, and keep the App secure.</li>
+              <li>We don’t sell personal data or use it for behavioral advertising.</li>
+              <li>You can request access, correction, or deletion at <a href="mailto:accounts@tes.edu.kw">accounts@tes.edu.kw</a>.</li>
+            </ul>
+
+            <h2>1) Scope</h2>
+            <p>This policy describes how The English School (“TES”, “we”, “us”) handles personal data when you use the App to view balances, make tuition and fee payments, and manage your account. It does not cover other school systems or websites with their own notices.</p>
+
+            <h2>2) Personal Data We Collect</h2>
+
+            <h3>A. Account &amp; Relationship Data (Parents/Guardians)</h3>
+            <ul>
+              <li>Name, email, phone, postal/billing address</li>
+              <li>Relationship to student(s), student selection/links</li>
+              <li>Login credentials (hashed), role/permissions</li>
+            </ul>
+
+            <h3>B. Student Billing Identifiers (About the Student)</h3>
+            <ul>
+              <li>Student name, school ID/registration number, class/year, campus, tuition account/ledger references</li>
+              <li><em>Note:</em> This app is for parents/guardians. We do not ask students to create App accounts.</li>
+            </ul>
+
+            <h3>C. Payment &amp; Transaction Data</h3>
+            <ul>
+              <li>Invoice/statement details, amounts due/paid, currency, timestamps</li>
+              <li>Payment method token, last 4 digits, brand, expiry, payment status, refunds, payer IP/country</li>
+              <li>Processed by: <em>[Insert payment provider(s)]</em> — responsible for PCI DSS compliance</li>
+            </ul>
+
+            <h3>D. Device &amp; Usage Data (App)</h3>
+            <ul>
+              <li>Device type/OS, App version, language, crash logs</li>
+              <li>IP address, coarse geolocation, App activity (e.g., viewed invoice, initiated payment)</li>
+              <li>Push notification token (if enabled)</li>
+            </ul>
+
+            <h3>E. Support &amp; Communications</h3>
+            <ul>
+              <li>Messages, call notes, attachments (e.g., proof of payment), survey responses</li>
+            </ul>
+
+            <h2>3) Why We Use Your Data</h2>
+            <ul>
+              <li><strong>Provide the App &amp; Payment Services:</strong> Manage accounts, display balances, process payments, send receipts.</li>
+              <li><strong>Security &amp; Fraud Prevention:</strong> Detect and prevent unauthorized access or misuse.</li>
+              <li><strong>Improve the App:</strong> Debugging, analytics, performance monitoring.</li>
+              <li><strong>Compliance:</strong> Accounting, auditing, and legal obligations.</li>
+            </ul>
+
+            <h2>4) How We Share Information</h2>
+            <p>We share data with payment providers, banks, technology vendors, and auditors as required to operate the App and meet legal obligations. We do not sell or share data for advertising purposes.</p>
+
+            <h2>5) International Data Transfers</h2>
+            <p>If data is transferred outside Kuwait (e.g., to the EEA/UK/US), we use appropriate safeguards such as Standard Contractual Clauses and vendor due diligence.</p>
+
+            <h2>6) Data Retention</h2>
+            <ul>
+              <li>Account data: Retained while active, and up to 7 years after closure.</li>
+              <li>Payment records: At least 7 years (tax and audit laws).</li>
+              <li>Logs: 90–365 days, unless required for security investigation.</li>
+            </ul>
+
+            <h2>7) Security</h2>
+            <p>We apply encryption, access control, secure development, and monitoring practices. No system is 100% secure—please keep your credentials safe.</p>
+
+            <h2>8) Your Choices &amp; Rights</h2>
+            <ul>
+              <li>Update account details or disable notifications in your App/device settings.</li>
+              <li>Request access, correction, or deletion by emailing <a href="mailto:accounts@tes.edu.kw">accounts@tes.edu.kw</a>.</li>
+            </ul>
+
+            <h2>9) Children &amp; Students</h2>
+            <p>The App is intended for parents and authorized payers. Students under 13 cannot create accounts.</p>
+
+            <h2>10) Cookies &amp; SDKs</h2>
+            <p>The App may use SDKs for crash reporting, performance, and analytics. We do not use advertising SDKs.</p>
+
+            <h2>11) Third-Party Services &amp; Links</h2>
+            <p>The App may display content from payment providers or other third parties. Review their privacy policies before entering any details.</p>
+
+            <h2>12) Automated Decision-Making</h2>
+            <p>We do not use automated decision-making without human involvement.</p>
+
+            <h2>13) Changes to This Policy</h2>
+            <p>We may update this policy periodically. Updates will be shown in the App and via email when material.</p>
+
+            <h2>14) Contact Us</h2>
+            <address>
+              <strong>The English School (TES)</strong><br/>
+              PO Box 379 - Safat, 13004 Kuwait<br/>
+              Email: <a href="mailto:accounts@tes.edu.kw">accounts@tes.edu.kw</a><br/>
+              Phone: +965 22271385
+            </address>
+
+            <hr class="my-5"/>
+
+            <h2>US “Notice at Collection” (for US Residents)</h2>
+            <p>We collect identifiers, commercial and education data for App functionality and compliance. We do not sell or share this data. Retention and rights follow Section 6 and 8.</p>
+
+            <h2>GDPR/UK Addendum</h2>
+            <p><strong>Controller:</strong> The English School, Kuwait</p>
+            <p><strong>Legal bases:</strong> Contract, Legal Obligation, Legitimate Interests, and Consent (as applicable).</p>
+            <p><strong>Recipients:</strong> Payment processors, hosting vendors, school integrators, auditors.</p>
+            <p><strong>Rights:</strong> Access, rectification, erasure, restriction, portability, objection, complaint.</p>
+
+            <hr class="mt-5"/>
+            <p class="text-center small text-muted">
+              © 2025 The English School (TES), Kuwait — All rights reserved.
+            </p>
+
+          </div>
+        </div>
+      </section>
+    </t>
+     <style>
+        .tes-privacy-policy h1, 
+        .tes-privacy-policy h2, 
+        .tes-privacy-policy h3 {
+          font-weight: 600;
+          color: #003366;
+        }
+        .tes-privacy-policy ul {
+          list-style-type: disc;
+          margin-left: 20px;
+        }
+        .tes-privacy-policy address {
+          background: #f8f9fa;
+          padding: 15px;
+          border-radius: 8px;
+        }
+      </style>
+  </template>
+</odoo>
